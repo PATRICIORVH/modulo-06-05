@@ -1,0 +1,23 @@
+<h1 class="mb-2">Bienvenido a {{tienda}}</h1>
+<p class="text-muted">{{bienvenida}}</p>
+
+<h2 class="mt-4">Productos</h2>
+
+<div class="row g-3">
+  {{#each productos}}
+    <div class="col-12 col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">{{nombre}}</h5>
+          <p class="card-text">Precio: ${{precio}}</p>
+
+          {{#if disponible}}
+            <span class="badge text-bg-success">En stock</span>
+          {{else}}
+            <span class="badge text-bg-danger">Agotado</span>
+          {{/if}}
+        </div>
+      </div>
+    </div>
+  {{/each}}
+</div>
